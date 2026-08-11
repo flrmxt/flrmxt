@@ -1,4 +1,3 @@
-<img src="https://raw.githubusercontent.com/flrmxt/flrmxt/output/snake.svg" alt="Snake animation" />
 
 ###
 
